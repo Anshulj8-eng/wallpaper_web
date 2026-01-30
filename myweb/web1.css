@@ -1,0 +1,161 @@
+body{
+     background-size: cover;
+        margin:0;
+        padding:0;
+}
+#header{
+  font-size: 70px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(11.jpg);
+    background-color: skyblue;
+    height: 90px;
+    width: 100%;
+    text-align: center;
+}
+hr {
+    height: 7px;
+    background-color: grey;
+    border: none;
+    margin: 0px 0;
+}
+
+
+   .mywallpaper{
+  background-color: rgba(26, 103, 63, 0.438);
+    color: rgb(220, 218, 213);
+    height: 60px;
+    justify-content: center;
+   }
+   
+   #wall{
+    border-radius: 18px;
+  border: 2px solid #3a1313; /* Add a border so the curve is visible */
+  padding: 1px; 
+    font-size: 30px;
+    font-style: italic;
+    height: 50px;
+    justify-content: center;
+    background-color: white;
+    position: relative;
+    left: 900px;
+    top: 2px;
+   }
+   .scroll-images{
+    display:flex;
+    background-color: #333;
+    height: 800px;
+    white-space:wrap;
+    padding: 10px;
+    overflow:aut0;
+   }
+
+   .scroll-images img{
+    padding: 10px;
+   }
+   #actionbar{
+    background-color: rgb(66, 60, 101);
+    color:white;
+    width: 100%;
+    text-align: center;
+   }
+   #mybuttons1,#mybuttons2,#mybuttons3,#mybuttons4,#mybuttons5,#mybuttons6,#mybuttons7,#mybuttons8{
+    background-color: blue;
+    color: aliceblue;
+    width: 100px;
+    height: 30px;
+     border-radius: 18px;
+  border: 1px solid #ccc; /* Add a border so the curve is visible */
+  padding: 1px; 
+   }
+   #first,#second,#third,#forth,#fifth{
+    width: 280px;
+   }
+   .newdiv{
+    display:flex;
+    background-color: #333;
+    height: 800px;
+    white-space:wrap;
+    padding: 10px;
+    overflow:aut0;
+   }
+   #f1{
+    height: 800px;
+    width: 300px;
+   }
+   #f2{
+    height: 800px;
+    width: 300px;
+   }
+   #f3{
+    height: 800px;
+    width: 300px;
+   }
+   #f4{
+    height: 800px;
+    width: 300px;
+   }
+   #f5{
+    height: 800px;
+    width: 300px;
+   }
+   .newdiv2{
+    display:flex;
+    background-color: #333;
+    height: 800px;
+    white-space:wrap;
+    padding: 10px;
+    overflow:aut0;
+   }
+   #f6{
+    height: 800px;
+    width: 300px;
+   }
+   #f7{
+    height: 800px;
+    width: 300px;
+   }
+   #f8{
+    height: 800px;
+    width: 300px;
+   }
+   #f9{
+    height: 800px;
+    width: 300px;
+   }
+   #f0{
+    height: 800px;
+    width: 300px;
+   }
+  
+   .btns{
+    padding:5px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+   }
+   .mybuttons{
+    background-color: #060688;
+    color: white;
+    border-radius: 60px;
+    text-decoration: none;
+    padding: 5px 8px 5px 8px;
+    margin: 5px;
+    text-align: center;
+    font-size: 22px;
+   }
+   .mybuttons:hover{
+    background-color: red;
+   }
+   #content
+   {
+    height:100px;
+    width:100%;
+   }
+   #footer{
+    font-size: 20px;
+    background-color: black;
+    height:200px;
+    width:100%;
+   }
